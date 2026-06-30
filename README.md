@@ -35,7 +35,7 @@ Project này tập trung vào việc xây dựng một hệ thống ML thực t�
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/vinhnh11/Fake_new.git
+git clone https://github.com/vinhnh11/Fake_news.git
 cd Fake_new
 ```
 
