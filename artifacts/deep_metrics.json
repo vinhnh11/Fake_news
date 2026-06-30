@@ -1,0 +1,21 @@
+{
+  "model_name": "DistilRoBERTa (fine-tuned)",
+  "base_model": "distilroberta-base",
+  "train_size": 35918,
+  "test_size": 8980,
+  "metrics": {
+    "eval_loss": 7.937667396618053e-05,
+    "eval_accuracy": 1.0,
+    "eval_precision": 1.0,
+    "eval_recall": 1.0,
+    "eval_f1": 1.0,
+    "eval_runtime": 132.2797,
+    "eval_samples_per_second": 67.886,
+    "eval_steps_per_second": 8.49,
+    "epoch": 2.0
+  },
+  "label_mapping": {
+    "real": 0,
+    "fake": 1
+  }
+}

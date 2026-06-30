@@ -1,0 +1,3 @@
+-r backend/requirements.txt
+-r training/requirements.txt
+-r training/requirements-transformer.txt

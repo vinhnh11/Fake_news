@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Datasets and generated ML artifacts
+data/*.csv
+data/*.jsonl
+data/*.parquet
+!data/.gitkeep
+
+backend/models/*
+!backend/models/.gitkeep
+training/artifacts/
+artifacts/deep_distilroberta/
+artifacts/*.bin
+artifacts/*.safetensors
+artifacts/checkpoint-*/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+.cache/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

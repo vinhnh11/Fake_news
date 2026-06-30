@@ -1,0 +1,119 @@
+{
+  "model_name": "TF-IDF + LinearSVC (title_text)",
+  "accuracy": 0.9963251670378619,
+  "precision": 0.9959583067432461,
+  "recall": 0.9970187393526405,
+  "f1_score": 0.9964882409279557,
+  "confusion_matrix": [
+    [
+      4265,
+      19
+    ],
+    [
+      14,
+      4682
+    ]
+  ],
+  "model_kind": "linear_svc",
+  "dataset_size": 44898,
+  "train_size": 35918,
+  "test_size": 8980,
+  "best_input_mode": "title_text",
+  "baselines": [
+    {
+      "model_kind": "dummy",
+      "input_mode": "title_text",
+      "model_name": "DummyClassifier most_frequent",
+      "accuracy": 0.5229398663697105,
+      "precision": 0.5229398663697105,
+      "recall": 1.0,
+      "f1_score": 0.6867505118455689,
+      "confusion_matrix": [
+        [
+          0,
+          4284
+        ],
+        [
+          0,
+          4696
+        ]
+      ]
+    },
+    {
+      "model_kind": "logistic_regression",
+      "input_mode": "title",
+      "model_name": "TF-IDF + Logistic Regression (title)",
+      "accuracy": 0.9507795100222717,
+      "precision": 0.959792477302205,
+      "recall": 0.9454855195911414,
+      "f1_score": 0.9525852821282986,
+      "confusion_matrix": [
+        [
+          4098,
+          186
+        ],
+        [
+          256,
+          4440
+        ]
+      ]
+    },
+    {
+      "model_kind": "logistic_regression",
+      "input_mode": "text",
+      "model_name": "TF-IDF + Logistic Regression (text)",
+      "accuracy": 0.9914253897550112,
+      "precision": 0.9935883735840991,
+      "recall": 0.9899914821124361,
+      "f1_score": 0.9917866666666667,
+      "confusion_matrix": [
+        [
+          4254,
+          30
+        ],
+        [
+          47,
+          4649
+        ]
+      ]
+    },
+    {
+      "model_kind": "logistic_regression",
+      "input_mode": "title_text",
+      "model_name": "TF-IDF + Logistic Regression (title_text)",
+      "accuracy": 0.9922048997772829,
+      "precision": 0.9942307692307693,
+      "recall": 0.9908432708688245,
+      "f1_score": 0.9925341296928327,
+      "confusion_matrix": [
+        [
+          4257,
+          27
+        ],
+        [
+          43,
+          4653
+        ]
+      ]
+    },
+    {
+      "model_kind": "linear_svc",
+      "input_mode": "title_text",
+      "model_name": "TF-IDF + LinearSVC (title_text)",
+      "accuracy": 0.9963251670378619,
+      "precision": 0.9959583067432461,
+      "recall": 0.9970187393526405,
+      "f1_score": 0.9964882409279557,
+      "confusion_matrix": [
+        [
+          4265,
+          19
+        ],
+        [
+          14,
+          4682
+        ]
+      ]
+    }
+  ]
+}

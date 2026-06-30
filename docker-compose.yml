@@ -1,0 +1,51 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: fake-news-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+      - CRAWL4AI_BASE_URL=http://crawl4ai:11235
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+    depends_on:
+      - crawl4ai
+    networks:
+      - fake-news-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      target: dev
+    container_name: fake-news-frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      - VITE_API_PROXY_TARGET=http://backend:8000
+    command: npm run dev
+    networks:
+      - fake-news-network
+    depends_on:
+      - backend
+
+  crawl4ai:
+    image: unclecode/crawl4ai:latest
+    container_name: crawl4ai-service
+    ports:
+      - "11235:11235"
+    environment:
+      - PYTHONUNBUFFERED=1
+    networks:
+      - fake-news-network
+
+networks:
+  fake-news-network:
+    driver: bridge

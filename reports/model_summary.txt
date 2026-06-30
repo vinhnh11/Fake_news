@@ -1,0 +1,27 @@
+Model Summary
+=============
+
+Best model
+----------
+
+- Model: TF-IDF + LinearSVC (title_text)
+- Input: title_text
+- Dataset size: 44,898
+- Train size: 35,918
+- Test size: 8,980
+
+Metrics
+-------
+
+- Accuracy: 0.9963
+- Precision: 0.9960
+- Recall: 0.9970
+- F1-score: 0.9965
+
+Notes
+-----
+
+The score is high on the Fake.csv/True.csv split, so the model should be treated
+as an educational MVP rather than a production fact-checker. The dataset may
+contain source/style artifacts that make the classification task easier than
+real-world fake-news detection.
